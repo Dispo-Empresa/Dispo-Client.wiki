@@ -2,35 +2,14 @@
 
 Segue algumas extensões que são essenciais no desenvolvimento em React
 
-**1 - Auto Close Tag** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**2 - Auto Complete Tag** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**3 - Auto Import** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**4 - Auto Rename Tag** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**5 - Color Highlight** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**6 - Git Blame** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
+**1 - Auto Close Tag** - _Fecha as tags automaticamente_ <br>
+**2 - Auto Complete Tag** - _Completa as tags automaticamente_ <br>
+**3 - Auto Import** - _Faz alguns imports de biliotecas automaticamente_ <br>
+**4 - Auto Rename Tag** - _Ao renomear a tag, o outro lado também vai ser renomeado_ <br>
+**5 - Color Highlight** - _Ao colocar uma cor no código, a extensão vai mostrar um preview dela_ <br>
+**6 - Git Blame**<br>
 **7 - Git History** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**8 - Github Pull Requests and Issues** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**9 - Live Server** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**10 - Live Server** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
-
-**11 - Live Server** <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/344426aa-fcb7-41fd-a2dd-0852f473b541" width="250" />
+**8 - Github Pull Requests and Issues** - _É possível fazer pull request diretamente do VSCode_ <br>
+**9 - Live Server** - _Ao salvar o código, o servidor vai atualizar automáticamente a página com as alterações_ <br>
+**10 - Prettier - Code Formatter** - _Formata o código ao salvar_ <br>
+**11 - vscode-icons** - _Coloca icones nas pastas e arquivos_ <br>
