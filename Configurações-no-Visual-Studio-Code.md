@@ -13,3 +13,49 @@ Segue algumas extensões que são essenciais no desenvolvimento em React
 **9 - Live Server** - _Ao salvar o código, o servidor vai atualizar automáticamente a página com as alterações_ <br>
 **10 - Prettier - Code Formatter** - _Formata o código ao salvar_ <br>
 **11 - vscode-icons** - _Coloca icones nas pastas e arquivos_ <br>
+
+### Temas
+
+Segue algumas extensões de temas:
+
+Dracula Official<br>
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4dd60bc6-2604-4bc0-9d0c-485eb17e8b9b" width="300" />
+<br><br>
+Tokyo Night<br>
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9ad4f42b-4477-4d61-b719-767db5708122" width="300" />
+<br><br>
+One Dark Pro<br>
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4b5cf30a-66a5-412e-86e8-e296328b6c5d" width="300" />
+
+Caso queira usar os temas do próprio VSCode, segue:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4d00c41a-d757-4973-91c7-cd5a8c3053b1" width="700" />
+
+
+### Formatação de texto:
+
+Deixe da seguinte forma:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6719338a-b40c-4dc9-8c47-509afc0a458b" width="700" />
+
+### Debug
+
+Raramente precisamos debugar o frontend pois temos ferramentas do próprio navegador que já nos auxilia nisso (F12 -> Abas Elements/Console/Networking/Application, Inspeção de elementos dentre outras) porém aqui vai a instrução para debugar no VSCode
+
+Aba debug > Run and debug: Isso vai fazer abrir uma nova instancia do projeto no navegador para depuração.
+
+Teclas de debug: 
+
+* `F9` - Coloca ou tira um novo breakpoint
+* `F10` - Continua
+* `F11` - Entra no método/função
+
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cfceeee1-fcbd-42c9-a68b-3fefc22cb81f" width="300" />
+
+
+### Comandos importantes
+
+
+* `CTRL + P` - Procurar qualquer arquivo no projeto
+* `CTRL + ,` - Procurar qualquer tipo de configuração (seja config do VSCode ou de alguma extensão)
