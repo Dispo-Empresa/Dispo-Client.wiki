@@ -59,3 +59,14 @@ Teclas de debug:
 
 * `CTRL + P` - Procurar qualquer arquivo no projeto
 * `CTRL + ,` - Procurar qualquer tipo de configuração (seja config do VSCode ou de alguma extensão)
+
+### Subindo pull request pelo VSCode
+
+Aba Source Control, sempre que fizer alguma alteração na branch elas vão aparecer nessa aba
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c9aa329b-4d79-4354-863e-6253a9c9c3bf" width="300" />
+
+Commit > Public Branch
+
+A partir desse momento a branch será enviada para o github para abertura do pull request
+
