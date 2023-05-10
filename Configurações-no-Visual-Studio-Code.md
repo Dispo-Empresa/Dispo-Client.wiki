@@ -64,9 +64,9 @@ Teclas de debug:
 
 Aba Source Control, sempre que fizer alguma alteração na branch elas vão aparecer nessa aba
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c9aa329b-4d79-4354-863e-6253a9c9c3bf" width="300" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/d9d0a6b3-2a8d-44f0-ae62-e675f73442e1" width="300" />
 
-Commit > Public Branch
+Coloque uma mensagem de commit de acordo com os padrões > Commit > Public Branch
 
 A partir desse momento a branch será enviada para o github para abertura do pull request
 
