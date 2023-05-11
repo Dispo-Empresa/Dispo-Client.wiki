@@ -1,1 +1,3 @@
-a
+npm install
+
+npm start
