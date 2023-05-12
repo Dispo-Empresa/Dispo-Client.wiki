@@ -1,18 +1,34 @@
 # Nomenclatura de branches
 
-**Branches remotas:**
+## Branches remotas:
 
 * Branch Desenv: _Em breve_.
 
 * Branch Release: _Em breve_.
 
-**Branches epic's**
+## Branches epic's
 
-_Em breve_
+**As branches epic devem ser criadas no seguinte padrão:**
 
-**Branches locais:**
+_epic/PRXX-DescricaoDoDesenvolvimento_
 
-...
+Segue exemplo:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9fb58ad9-b3d7-422e-adf8-f89298baf5b4" width="200" />
+
+## Branches locais:
+
+É importante também termos padrões em nossas branches locais para conseguir manter a organização quando haver muitos pull requests em aberto
+
+Padrões de branches locais:
+
+* develop - _Um desenvolvimento grande, o primeiro pull request da nova funcionalidade_
+* feature - _Uma melhoria feita em cima de uma develop_
+* bugfix - _Uma correção ou pequena melhoria feita em cima de alguma feature ou develop_
+
+**Segue o exemplo de uma branch de correção:**
+
+bugfix/PRXX-CorrecaoAoClicarNoBotao
 
 # Criando uma nova branch
 
