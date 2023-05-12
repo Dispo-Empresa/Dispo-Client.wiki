@@ -11,6 +11,11 @@ Crie uma pasta para guardar o projeto em sua máquina, pasta padrão:
 
 _C:\Workbench\Visual studio code_
 
+**Explicação:**
+
+* Pasta **Workbench**: É sempre bom ter uma pasta para guardar os projetos
+* Pasta **Visual studio code**: Uma pasta para diferenciar o que está sendo feito no vs e no vscode, neste caso nosso front é feito no vscode
+
 Clone o projeto na pasta acima.
 
 _Ao criar uma pasta padrão, fica mais fácil a comunicação entre a equipe, visto que todos vão ter o mesmo caminho de projeto._
