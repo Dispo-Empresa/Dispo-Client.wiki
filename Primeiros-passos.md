@@ -1,11 +1,11 @@
-### Ferramentas para instalar:
+# Ferramentas para instalar:
 
 - Visual Studio Code - https://code.visualstudio.com/download
 - Node JS - https://nodejs.org/en
 - Git - https://git-scm.com/downloads
 - Tortoise Git - https://tortoisegit.org/
 
-### Clonando o projeto:
+# Clonando o projeto:
 
 Crie uma pasta para guardar o projeto em sua máquina, pasta padrão:
 
@@ -20,7 +20,7 @@ Clone o projeto na pasta acima.
 
 _Ao criar uma pasta padrão, fica mais fácil a comunicação entre a equipe, visto que todos vão ter o mesmo caminho de projeto._
 
-### Abrindo o projeto no Visual Studio Code
+## Abrindo o projeto no Visual Studio Code
 
 Abra a pasta do projeto _C:\Workbench\Visual studio code\Dispo-Web_, abra um terminal por dentro
 
