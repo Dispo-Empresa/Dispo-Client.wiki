@@ -6,7 +6,7 @@
 
 * Branch Release: _Em breve_.
 
-## Branches epic's
+## Branches epic's:
 
 **As branches epic devem ser criadas no seguinte padrão:**
 
