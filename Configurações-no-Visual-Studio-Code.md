@@ -1,4 +1,4 @@
-### Extensões no VSCode
+# Extensões no VSCode
 
 Segue algumas extensões que são essenciais no desenvolvimento em React
 
@@ -14,9 +14,9 @@ Segue algumas extensões que são essenciais no desenvolvimento em React
 **10 - Prettier - Code Formatter** - _Formata o código ao salvar_ <br>
 **11 - vscode-icons** - _Coloca icones nas pastas e arquivos_ <br>
 
-### Temas
+# Temas
 
-Segue algumas extensões de temas:
+## Extensões
 
 Dracula Official<br>
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4dd60bc6-2604-4bc0-9d0c-485eb17e8b9b" width="300" />
@@ -27,24 +27,24 @@ Tokyo Night<br>
 One Dark Pro<br>
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4b5cf30a-66a5-412e-86e8-e296328b6c5d" width="300" />
 
-Caso queira usar os temas do próprio VSCode, segue:
+## Temas do próprio VSCode
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4d00c41a-d757-4973-91c7-cd5a8c3053b1" width="700" />
 
 
-### Formatação de texto:
+# Formatação de texto:
 
 Deixe da seguinte forma:
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6719338a-b40c-4dc9-8c47-509afc0a458b" width="700" />
 
-### Debug
+# Debug
 
 Raramente precisamos debugar o frontend pois temos ferramentas do próprio navegador que já nos auxilia nisso (F12 -> Abas Elements/Console/Networking/Application, Inspeção de elementos dentre outras) porém aqui vai a instrução para debugar no VSCode
 
 Aba debug > Run and debug: Isso vai fazer abrir uma nova instancia do projeto no navegador para depuração.
 
-Teclas de debug: 
+## Teclas de debug
 
 * `F9` - Coloca ou tira um novo breakpoint
 * `F10` - Continua
@@ -54,13 +54,13 @@ Teclas de debug:
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cfceeee1-fcbd-42c9-a68b-3fefc22cb81f" width="300" />
 
 
-### Comandos importantes
+# Comandos importantes
 
 
 * `CTRL + P` - Procurar qualquer arquivo no projeto
 * `CTRL + ,` - Procurar qualquer tipo de configuração (seja config do VSCode ou de alguma extensão)
 
-### Subindo pull request pelo VSCode
+# Subindo pull request pelo VSCode
 
 Aba Source Control, sempre que fizer alguma alteração na branch elas vão aparecer nessa aba
 
