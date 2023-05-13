@@ -1,6 +1,6 @@
 # Nomenclatura de branches
 
-## Branches remotas:
+## Branches remotas
 
 * Branch master: É a principal por enquanto e é a branch que deve ser apontada ao criar um pull request
 
@@ -8,7 +8,7 @@
 
 * Branch Release: _Em breve_.
 
-## Branches epic's:
+## Branches epic's
 
 **As branches epic devem ser criadas no seguinte padrão:**
 
@@ -18,7 +18,7 @@ Segue exemplo:
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9fb58ad9-b3d7-422e-adf8-f89298baf5b4" width="200" />
 
-## Branches locais:
+## Branches locais
 
 É importante também termos padrões em nossas branches locais para conseguir manter a organização quando haver muitos pull requests em aberto
 
