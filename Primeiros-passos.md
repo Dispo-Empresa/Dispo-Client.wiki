@@ -1,11 +1,11 @@
-# Ferramentas para instalar:
+# Ferramentas para instalar
 
 - Visual Studio Code - https://code.visualstudio.com/download
 - Node JS - https://nodejs.org/en
 - Git - https://git-scm.com/downloads
 - Tortoise Git - https://tortoisegit.org/
 
-# Clonando o projeto:
+# Clonando o projeto
 
 Crie uma pasta para guardar o projeto em sua máquina, pasta padrão:
 
