@@ -20,7 +20,7 @@ Clone o projeto na pasta acima.
 
 _Ao criar uma pasta padrão, fica mais fácil a comunicação entre a equipe, visto que todos vão ter o mesmo caminho de projeto._
 
-## Abrindo o projeto no Visual Studio Code
+# Abrindo o projeto no Visual Studio Code
 
 Abra a pasta do projeto _C:\Workbench\Visual studio code\Dispo-Web_, abra um terminal por dentro
 
