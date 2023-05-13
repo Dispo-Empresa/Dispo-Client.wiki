@@ -2,6 +2,8 @@
 
 ## Branches remotas:
 
+* Branch master: É a principal por enquanto e é a branch que deve ser apontada ao criar um pull request
+
 * Branch Desenv: _Em breve_.
 
 * Branch Release: _Em breve_.
