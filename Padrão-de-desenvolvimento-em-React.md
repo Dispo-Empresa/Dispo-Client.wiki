@@ -78,6 +78,25 @@ Aqui ficam armazenados os estilos que vão ser usados em todo o sistema, só pod
 
 _**Exemplo:** Caso uma página não tenha seu css próprio, o css que ela vai buscar vai ser esse arquivo padrão_
 
+## Arquivos de Css
+
+Assim como tudo no sistema, os arquivos `css` também devem ter um padrão.
+
+* **O nome padrão de qualquer arquivo css deve ser `styles.css`**
+* **Os arquivos css devem respeitar as pastas da onde estiverem, segue exemplo abaixo:**
+
+### Cenário 1:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/bfa0bcf9-1217-47a5-99f6-24fadcfbe8fd" width="200" />
+
+Nesse cenário temos um arquivo styles.css que está dentro da pasta `notification`, além dele temos o arquivo `Notification.jsx` que é a implementação do componente. Neste caso o arquivo styles.css deve ser chamado apenas no `Notification.jsx`, ou seja, ele é uma estilização que **pertence** ao componente `Notification`
+
+### Cenário 2:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8edc651d-0a2b-4f7a-a416-cd0639806422" width="200" />
+
+Neste outro cenário temos o arquivo styles.css dentro da pasta `alert` que está 1 nível acima da pasta `notification`, dessa forma podemos usar o css tanto no nos componentes dentro da pasta `notification` quanto na pasta `panel` já que é um css mais abstrato.
+
 # Rotas
 
 Basicamente hoje as rotas públicas e privadas são separadas da seguinte forma:
@@ -104,6 +123,51 @@ E pronto, basta testar a rota para ver ela funcionando, lembrando que se for uma
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c0fc94cd-a9eb-4f4d-8648-872fa79fa6d9" width="600"/>
 
+# Importando e Exportando
+
+## Padrão de importação
+
+As importações devem seguir a seguinte ordem:
+
+1. Dependências externas - função default
+2. Dependências externas - funções de 1 só arquivo
+3. Dependências internas - função default
+4. Dependências internas - funções de 1 só arquivo
+
+**Exemplo:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/fa5ec9fa-e68e-452d-8c34-d0bc38583134" width="800" />
+
+## Função única e várias funções em um só arquivo
+
+### Importando
+
+#### Importando função default do arquivo
+
+Quando o arquivo tem apenas uma função exportada e está marcada com a palavra chave `default`, podemos importar apenas chamando o nome da função exportada.
+
+**Exemplo: `import ContentPage from "../../../layouts/content/ContentPage"`**
+
+#### Importando várias funções de um mesmo arquivo
+
+Quando um arquivo tem várias funções exportadas, podemos importar 1 ou mais funções de uma vez apenas adicionando `{}` e colocando a função dentro.
+
+**Exemplo: `import { SaveButton, CollapseButton } from "../../../components/ui/buttons/icons/IconButton"`**
+
+### Exportando
+
+#### Exportando função default do arquivo
+
+Para exportar a unica função do arquivo podemos usar o `export default`.
+
+**Exemplo: `export default ContentPage`**
+
+#### Exportando várias funções de um mesmo arquivo
+
+Para exportar várias funções do arquivo, devemos adicionar `{}` e separar as funções por `,`.
+
+**Exemplo: `export { CollapseButton, SaveButton, QueryDataButton, EditButton, MoreButton }`**
+
 # Páginas
 
 ## Criando uma nova página
@@ -115,4 +179,19 @@ E pronto, basta testar a rota para ver ela funcionando, lembrando que se for uma
 **Implementando uma div comum**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e8ac0d67-6435-461a-b949-7354b884b611" width="300"/>
-<br>
+
+## Nomenclatura das páginas
+
+Todas as páginas devem ter o sufixo **`Card`** no final do nome, é uma boa convenção para conseguirmos distinguir com facilidade o que são páginas ou não.
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/4ee22323-bb16-40f3-88de-f0ba29b55447" width="200" />
+
+Arquivo `DashboardCard.jsx`
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/60596a99-3641-459d-b550-e108173355d2" width="200" />
+
+## Exportando uma página
+
+Todos os arquivos de páginas devem ter apenas uma função retornando a página, dessa forma deve-se exportar usando a palavra chave `default`
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9c4d95fd-856d-4472-ab38-2a43b7940cf5" width="400" />
