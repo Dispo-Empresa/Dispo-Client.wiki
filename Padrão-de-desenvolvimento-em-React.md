@@ -44,7 +44,25 @@ URL da rota:
 
 ## Arquivo App.jsx e index.js
 
+### index.jsx
+
 O arquivo index.js é o primeiro arquivo a ser renderizado pelo react, ou seja, quando o sistema inicia, é o primeiro arquivo a ser olhado.
+
+Neste arquivo é aonde acontece o render das páginas com o DOM
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e0218715-bb54-4d2d-a3e4-1bef1d25e6b3" width="300" />
+
+O DOM basicamente é o que diferencia o React do Html, javascript e css padrão, sem ele não é possível fazer uma aplicação React pois não vai dar de colocar Html, javascript e css em um mesmo contexto de arquivo assim como fazemos no React.
+
+<a href="https://www.youtube.com/watch?v=Y4eLtNOuKak&ab_channel=LucasNhimi">Diferença entre aplicação com o DOM e sem ele</a>
+
+O `StrictMode` é um modo para deixar a aplicação mais segura
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/24ddeaa0-1f8b-4999-8e87-3e5ca39e1dd9" width="300" />
+
+<a href="https://legacy.reactjs.org/docs/strict-mode.html#:~:text=StrictMode%20is%20a%20tool%20for,not%20impact%20the%20production%20build.">Mais sobre o StrictMode</a>
+
+### App.jsx
 
 O arquivo App.jsx é um arquivo que configuramos os scripts/componentes que queremos que rode a todo momento na aplicação, devemos tomar muito cuidado ao chamar/criar algo nele pois vai ser carregado independentemente da rota
 
