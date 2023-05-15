@@ -1,8 +1,10 @@
-# Arquitetura de pastas
+# Arquitetura de Pastas e Arquivos
 
 **Quando falamos de pastas em react, o mais importante não é ter a melhor estrutura de pastas, mas sim ter padrão.**
 
 **Assim como todo bom projeto, é preciso ter uma boa organização para o projeto escalar cada vez mais e da melhor forma, dessa forma ele está dividido nas seguintes camadas/pastas**
+
+## Organização das pastas
 
 _**Obs:** Isso é um padrão de mercado então não foi algo meramente criado sem uma boa pesquisa antes_
 
@@ -42,7 +44,7 @@ URL da rota:
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/1ec7f89a-aa1f-43db-af21-b58676dd62d7" width="400" />
 
-## Arquivo App.jsx e index.js
+## Arquivos App.jsx e index.js
 
 ### index.jsx
 
@@ -68,7 +70,21 @@ O arquivo App.jsx é um arquivo que configuramos os scripts/componentes que quer
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/73a62337-bb35-4d61-a8c9-0d7edf914300" width="600" />
 
-# Criando uma Rota
+# Rotas
+
+Basicamente hoje as rotas públicas e privadas são separadas da seguinte forma:
+
+**Caso tenha `/login` na rota, é uma rota pública, caso não tenha, é privada.**
+
+## Rotas públicas - Sem token após login
+
+As rotas públicas são rotas que **não precisam** de um token salvo no navegador para serem acessadas.
+
+## Rotas privadas  - Com token após login
+
+As rotas privadas por sua vez são rotas que **precisam** de um token salvo no navegador para serem acessadas.
+
+## Criação de uma nova rota
 
 Criando uma nova página: 
 
