@@ -142,13 +142,13 @@ As importações devem seguir a seguinte ordem:
 
 ### Importando
 
-#### Importando função default do arquivo
+**Importando função default do arquivo**
 
 Quando o arquivo tem apenas uma função exportada e está marcada com a palavra chave `default`, podemos importar apenas chamando o nome da função exportada.
 
 **Exemplo: `import ContentPage from "../../../layouts/content/ContentPage"`**
 
-#### Importando várias funções de um mesmo arquivo
+**Importando várias funções de um mesmo arquivo**
 
 Quando um arquivo tem várias funções exportadas, podemos importar 1 ou mais funções de uma vez apenas adicionando `{}` e colocando a função dentro.
 
@@ -156,13 +156,13 @@ Quando um arquivo tem várias funções exportadas, podemos importar 1 ou mais f
 
 ### Exportando
 
-#### Exportando função default do arquivo
+**Exportando função default do arquivo**
 
 Para exportar a unica função do arquivo podemos usar o `export default`.
 
 **Exemplo: `export default ContentPage`**
 
-#### Exportando várias funções de um mesmo arquivo
+**Exportando várias funções de um mesmo arquivo**
 
 Para exportar várias funções do arquivo, devemos adicionar `{}` e separar as funções por `,`.
 
