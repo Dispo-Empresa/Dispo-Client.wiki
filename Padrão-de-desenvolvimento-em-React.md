@@ -70,40 +70,49 @@ O arquivo App.jsx é um arquivo que configuramos os scripts/componentes que quer
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/73a62337-bb35-4d61-a8c9-0d7edf914300" width="600" />
 
+### index.css
+
+Aqui ficam armazenados os estilos que vão ser usados em todo o sistema, só podem ser subistituidos por algum css mais específico
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/26574a0a-1183-4a32-ac92-299a0357d1b5" width="500" />
+
+_**Exemplo:** Caso uma página não tenha seu css próprio, o css que ela vai buscar vai ser esse arquivo padrão_
+
 # Rotas
 
 Basicamente hoje as rotas públicas e privadas são separadas da seguinte forma:
 
 **Caso tenha `/login` na rota, é uma rota pública, caso não tenha, é privada.**
 
-## Rotas públicas - Sem token após login
+### Rotas públicas - Sem token após login
 
 As rotas públicas são rotas que **não precisam** de um token salvo no navegador para serem acessadas.
 
-## Rotas privadas  - Com token após login
+### Rotas privadas  - Com token após login
 
 As rotas privadas por sua vez são rotas que **precisam** de um token salvo no navegador para serem acessadas.
 
-## Criação de uma nova rota
+## Criando uma nova rota
 
-Criando uma nova página: 
+**RouteController** é o componente responsável por validar para ver se a rota é pública ou privada e também por validar se deve mostrar todo o `layout body` ou não
+
+Abra uma nova tag `Route`, passe a url que vai pertencer a ela e passe os elementos que ela deve carregar que sempre deve conter a tag `RouteController` para a rota ser controlada e a pagina que vai pertencer a essa rota, neste caso estamos fazendo com a página `TestPage`
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e8cba29c-846d-49ba-8868-ac21aefb2739" width="400"/>
+
+E pronto, basta testar a rota para ver ela funcionando, lembrando que se for uma rota privada deve haver login antes.
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c0fc94cd-a9eb-4f4d-8648-872fa79fa6d9" width="600"/>
+
+# Páginas
+
+## Criando uma nova página
+
+**Como já vimos antes, as páginas devem ser criadas na pasta pages**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/1d906b4b-945a-4c2b-b1a0-59b8e47e04ba" width="300"/>
-<br>
+
+**Implementando uma div comum**
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e8ac0d67-6435-461a-b949-7354b884b611" width="300"/>
 <br>
-
-Chamando a nova página no arquivo `Route.jsx`:
-
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9cdcd778-52c2-4ec1-8c01-a3fb881d5b2e" width="400"/>
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e8cba29c-846d-49ba-8868-ac21aefb2739" width="400"/>
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c0fc94cd-a9eb-4f4d-8648-872fa79fa6d9" width="600"/>
-<br>
-
-**Criando um conteúdo:**
-
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6efd5a1d-8a01-4580-80aa-31b5d719d11e" width="600"/>
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/915eede0-b215-491c-8e61-cdab07f9751d" width="600"/>
