@@ -203,3 +203,11 @@ Sempre que precisar utilizar cores para um botão, ou background ou qualquer out
 **Exemplo:**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6233f79e-8472-4342-a3ee-5d1fed3a8cac" width="400" />
+
+# Hooks
+
+_building..._
+
+# Chamando API's
+
+_building..._
