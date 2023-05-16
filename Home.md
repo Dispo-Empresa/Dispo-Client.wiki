@@ -18,3 +18,32 @@ Caso ainda não tenha entendido, ou quer reforçar o conhecimento, segue vídeo 
 
 # Wikis do projeto front - Ordenadas
 
+***
+
+### [Primeiros passos](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Primeiros-passos)
+
+***
+
+### [Configurações no Visual Studio Code](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Configura%C3%A7%C3%B5es-no-Visual-Studio-Code)
+
+***
+
+### [Configuração de Ambiente](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Configura%C3%A7%C3%A3o-de-Ambiente)
+
+***
+
+### [Configuração de Ambiente](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Configura%C3%A7%C3%A3o-de-Ambiente)
+
+***
+
+### [Versionamento com GIT e Github](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Versionamento-com-GIT-e-Github)
+
+***
+
+### [Layouts no React](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Layouts-no-React)
+
+***
+
+### [Padrão de desenvolvimento em React](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Padr%C3%A3o-de-desenvolvimento-em-React)
+
+***
