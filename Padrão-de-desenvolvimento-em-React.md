@@ -195,3 +195,11 @@ Arquivo `DashboardCard.jsx`
 Todos os arquivos de páginas devem ter apenas uma função retornando a página, dessa forma deve-se exportar usando a palavra chave `default`
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9c4d95fd-856d-4472-ab38-2a43b7940cf5" width="400" />
+
+# Cores
+
+Sempre que precisar utilizar cores para um botão, ou background ou qualquer outra coisa, use as cores default do sistema, elas estão na pasta `themes`
+
+**Exemplo:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6233f79e-8472-4342-a3ee-5d1fed3a8cac" width="400" />
