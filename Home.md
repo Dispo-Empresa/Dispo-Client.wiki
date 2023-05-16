@@ -6,12 +6,15 @@ O React nada mais é que HTML + JavaScript + CSS em uma mesma biblioteca, um fat
 
 # Entendendo o React
 
-O react pode ser comparado com Lego, cada peça é um componente que você pode reutilizar em vários lugares do código e que em componente a componente, o pode ser construído um sistema enorme
+O react pode ser comparado com **Lego**, cada peça é um componente que você pode reutilizar em vários lugares do código e que em componente a componente, o pode ser construído um sistema enorme
 
-Clique na imagem para entender melhor a analogia.
+Clique na imagem para entender melhor a analogia entre **Lego** e o **React**.
 
 <a href="https://www.tabnews.com.br/gabrielmarques/entendendo-react-com-lego"><img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/2860166e-2bd7-4be0-a237-88b9ef2cdac7" width="500" /></a>
 
 Caso ainda não tenha entendido, ou quer reforçar o conhecimento, segue vídeo onde é mostrado uma outra visão sobre o react:
 
 <a href="https://www.youtube.com/watch?v=aJR7f45dBNs&ab_channel=FilipeDeschamps"><img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/6119ab3f-3829-420b-a6d0-bba5e40f47a0" width="400" /></a>
+
+# Wikis do projeto front - Ordenadas
+
