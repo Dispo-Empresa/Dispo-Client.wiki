@@ -32,10 +32,6 @@ Caso ainda não tenha entendido, ou quer reforçar o conhecimento, segue vídeo 
 
 ***
 
-### [Configuração de Ambiente](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Configura%C3%A7%C3%A3o-de-Ambiente)
-
-***
-
 ### [Versionamento com GIT e Github](https://github.com/Dispo-Empresa/Dispo-Client/wiki/Versionamento-com-GIT-e-Github)
 
 ***
