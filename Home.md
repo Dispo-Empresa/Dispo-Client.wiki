@@ -10,7 +10,7 @@ O react pode ser comparado com **Lego**, cada peça é um componente que você p
 
 Clique na imagem para entender melhor a analogia entre **Lego** e o **React**.
 
-<a href="https://www.tabnews.com.br/gabrielmarques/entendendo-react-com-lego"><img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/2860166e-2bd7-4be0-a237-88b9ef2cdac7" width="500" /></a>
+<a href="https://www.tabnews.com.br/gabrielmarques/entendendo-react-com-lego"><img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/2860166e-2bd7-4be0-a237-88b9ef2cdac7" width="400" /></a>
 
 Caso ainda não tenha entendido, ou quer reforçar o conhecimento, segue vídeo onde é mostrado uma outra visão sobre o react:
 
