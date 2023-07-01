@@ -54,9 +54,43 @@ Neste cenário estamos passando um título para o conteúdo e os botões que que
 
 # Formulários
 
+Para padronizar os registros e visualizações de dados temos os seguintes layouts:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/bce14749-c92e-479e-92bc-dd5608d0fb09" width="200" />
+
 ## Registros
 
-_buiding..._
+### Layout de registro **Classic:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8690725c-25a2-4d18-af62-fc6fb97cddf7" width="600" />
+
+**Parâmetros:**
+
+1. title: Título do painel de registro
+2. alertPanel: Padrão de alerta em painel
+3. children: Conteúdo dentro do painel de registro (TextFields)
+4. onSave: Função executada ao clicar no botão save
+5. buttons: Botões personalizados que podem ser passados para o painel de registro (ButtonGroup)
+6. hideSaveButton: Booleano controlador para o botão save aparecer ou não
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/348f7237-a2a4-4170-9757-288d128b7846" width="200" />
+
+**Usabilidade:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/5ce1d05a-0b4e-452a-bd2e-bfa14aa6045f" width="500" />
+
+### Layout de registro **Multistep:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/5f33c8be-dbcd-4740-8808-0a364e03db69" width="600" />
+
+**Parâmetros:**
+
+1. title: Título do painel de registro
+2. alertPanel: Padrão de alerta em painel
+3. children: Conteúdo dentro do painel de registro (TextFields)
+4. onSave: Função executada ao clicar no botão save
+5. buttons: Botões personalizados que podem ser passados para o painel de registro (ButtonGroup)
+6. hideSaveButton: Booleano controlador para o botão save aparecer ou não
 
 ## Visualizações
 
