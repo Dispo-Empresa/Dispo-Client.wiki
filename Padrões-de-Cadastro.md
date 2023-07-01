@@ -8,7 +8,15 @@ Convenções:
 
 ## useFields:
 
+![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/5055285c-6849-40b8-be53-789a8bfde07d)
+
+![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/edef5d5d-c112-4b52-8857-6920562e394c)
+
+
 ## validations:
+
+![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/3cfa68b5-e9a2-40f6-94f5-f22cd7e3f1c3)
+
 
 # Cadastro Simples
 
