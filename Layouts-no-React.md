@@ -14,7 +14,7 @@ A sidebar é aonde vamos armazenar os módulos e submódulos do sistema.
 
 Vá no caminho `layouts\body\sidebar\content\Itens`
 
-**Ícones:** Para os ícones, podemos usar da biblioteca **MUI** (Devemos usar os icones Filled): <a href="https://mui.com/material-ui/material-icons/?query=bars">Icones MUI</a>
+**Ícones:** Para os ícones, podemos usar da biblioteca **MUI** (Devemos usar os icones do tipo **Filled**): <a href="https://mui.com/material-ui/material-icons/?query=bars">Icones MUI</a>
 
 **Módulo padrão:**
 
