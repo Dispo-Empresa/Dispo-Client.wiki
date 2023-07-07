@@ -14,7 +14,7 @@ A sidebar é aonde vamos armazenar os módulos e submódulos do sistema.
 
 Vá no caminho `layouts\body\sidebar\content\Itens`
 
-**Ícones:** Para os ícones, podemos usar da biblioteca **React-icons**: https://react-icons.github.io/react-icons/
+**Ícones:** Para os ícones, podemos usar da biblioteca **MUI**: https://mui.com/material-ui/material-icons/?query=bars
 
 **Módulo padrão:**
 
