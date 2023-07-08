@@ -60,7 +60,7 @@ Para padronizar os registros e visualizações de dados temos os seguintes layou
 
 ## Registros
 
-### Layout de registro **Classic:**
+### Layout de registro **Classic**
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8690725c-25a2-4d18-af62-fc6fb97cddf7" width="600" />
 
