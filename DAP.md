@@ -1,1 +1,0 @@
-# Dispo API Pattern
