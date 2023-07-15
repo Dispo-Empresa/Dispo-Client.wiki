@@ -23,6 +23,8 @@ O DAP é uma convenção feita para padronizar chamadas de API no Dispo
 
 https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1
 
+https://axios-http.com/ptbr/docs/intro
+
 ![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/fd0847ca-a3de-4b03-a300-d7c5ea041fcd)
 
 
