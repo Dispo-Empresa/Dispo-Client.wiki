@@ -1,6 +1,6 @@
 # Como aplicar o Dispo Api Pattern no react?
 
-O DAP é uma convenção feita para padronizar chamadas de API no Dispo
+O DAP é uma convenção feita para padronizar as API's do Dispo, tanto as chamadas quanto para as implementações.
 
 <a href="https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1">Padrão de URL usado</a>
 
@@ -10,7 +10,9 @@ O DAP é uma convenção feita para padronizar chamadas de API no Dispo
 
 `src/data/constants/endpoints.js`
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c3dfdf98-48b6-4a7f-af5b-9e7467c6bf67" width="500px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c3dfdf98-48b6-4a7f-af5b-9e7467c6bf67" width="400px" />
+<br>
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8924dad9-8372-4705-8e88-232f0da63060" width="400px" />
 
 ## Chamadas de métodos HTTP
 
