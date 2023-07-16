@@ -20,6 +20,8 @@ Fazendo a chamadada de um GET e usando os retornos do API_RESPONSE
 
 ## Adicionando um novo endpoint
 
+Em um contexto de desenvolvimento de API, um endpoint é um URL específico em que as solicitações podem ser feitas para interagir com o serviço ou aplicativo subjacente. Os endpoints são usados para executar operações específicas, como recuperar dados, enviar dados, atualizar informações ou excluir recursos.
+
 `src/data/constants/endpoints.js`
 
 O padrão para os endpoints seguem o padrão de controllers no c#
