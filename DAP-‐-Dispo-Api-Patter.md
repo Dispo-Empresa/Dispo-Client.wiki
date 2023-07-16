@@ -88,31 +88,59 @@ Quando for passar algum id como parametro para um get, put ou remove, pode ser p
 
 ### POST
 
+**Objeto a ser passado como parâmetro para o body**
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/2ee389cf-8e97-4b30-94fd-732e294d3b14" width="300px" />
+
+**Exemplo de método POST no c#, o parâmetro deve ter o [FromBody] para a api identificar que ele vai vir do body e não de outro lugar, como na rota ou algo do tipo**
+
+**Chamada:**
+
+**Parâmetros: (endpoint, data)**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e495ba52-63d4-4f1b-ae0c-bcd6111de463" width="500px" />
+
+**Chamada:**
+
+**Parâmetros: (endpoint, data)**
 <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/609a3a1c-976e-4fba-91ea-8b73a0b94d02" width="300px" />
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e495ba52-63d4-4f1b-ae0c-bcd6111de463" width="300px" />
-<br>
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cb8b4b3c-0022-4dfa-b5d1-dbeb8140d26d" width="300px" />
+
+**Dto de exemplo:**
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/1b6ad31f-fc9d-462b-bbcd-5c5d6a10efe5" width="300px" />
 
 ### GET
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/eacb56e4-8fce-44f9-a9b8-b9e3cd20bd35" width="400px" />
+**Exemplos de Get's**
+
+1. Sem parâmetros
+
+2. Por Id
+
+3. Com dois ou mais parâmetros
+
+**Chamada:**
+
+**Parâmetros: (endpoint, parameters)**
 <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/22c4f17c-1ee3-4b5c-ae8c-797c28eaca07" width="400px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/7b841391-5268-4167-80a3-6481930d14ec" width="300px" />
 
 ### PUT
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/5561431e-7d8e-4f84-9943-3bcb97c72b0b" width="400px" />
+**Chamada:**
+
+**Parâmetros: (endpoint, id, data)**
 <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e2712804-7c5c-46c0-85ab-1f15c0f8155c" width="400px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/bcf22dda-5f80-4179-80c8-e71370b8ed22" width="500px" />
 
 ### DELETE
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/d2a8a3ed-cccb-43d5-857f-3cb8ce6f126d" width="300px" />
+**Chamada:**
+
+**Parâmetros: (endpoint, id)**
 <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9e5d1b58-5fdd-4aac-ad54-d30e647ce89f" width="300px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c4bb6e72-84f4-478f-adf3-ab36da4955bb" width="500px" />
 
 ## Configurações e chamada de API
 
