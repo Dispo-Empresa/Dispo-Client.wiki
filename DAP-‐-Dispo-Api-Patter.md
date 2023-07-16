@@ -53,6 +53,37 @@ A rota do controller deve ter o final com o nome do controller em minúsculo
 
 ## Chamadas de métodos HTTP
 
+Para as chamadas de API temos os métodos get, post, put e remove que estão localizados no seguinte caminho:
+
+`src/services/methods.js`
+
+_**Obs:** Tem que ser remove pois a palavra "delete" é uma palavra restrita do javascript e não pode ser usada como nome de varíavel/constante ou qualquer coisa do tipo._
+
+No caso de parametros passados por body a variável deve ser da seguinte forma:
+
+`var data = {
+  campo: valor
+  ...
+}`
+
+Os endpoints devem ser passados através das constantes definidas no arquivo endpoints.js.
+
+Quando for passar algum id como parametro para um get, put ou remove, pode ser passado diretamente, porém quando existir mais de um parâmetro deve ser passado no seguinte padrão:
+
+`[
+  { key: "campo1", value: valorCampo1 },
+  { key: "campo2", value: valorCampo2 },
+]`
+
+**Exemplos usados na imagem:**
+
+* **responseGetAll**: Get sem parâmetros deve ser chamado apenas com o endpoint
+* **responseGetId**: Get com apenas um parâmetro sendo ele o Id
+* **responseGetParameters**: Get com mais de um parâmetro
+* **responsePost**: Post com um objeto sendo enviado no body
+* **responsePut**: Put com o id sendo passado como parâmetro e um objeto no body
+* **responseRemove**: Delete com o id sendo enviado como parâmetro
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cde56174-bc98-46a5-8c41-58ecff5c3f14" width="400px" />
 
 ### POST
@@ -84,12 +115,6 @@ A rota do controller deve ter o final com o nome do controller em minúsculo
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/9e5d1b58-5fdd-4aac-ad54-d30e647ce89f" width="300px" />
 
 ## Configurações e chamada de API
-
-Para as chamadas de API temos os métodos get, post, put e remove que estão localizados no seguinte caminho:
-
-`src/services/methods.js`
-
-_**Obs:** Tem que ser remove pois a palavra "delete" é uma palavra restrita do react e não pode ser usada como nome de varíavel/constante ou qualquer coisa do tipo._
 
 * A **base da URL** por enquanto é o localhost
 * O **timeout** configurado é de 10 segundos
