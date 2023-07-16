@@ -1,35 +1,22 @@
-# Como aplicar o DAP
+# O que é o DAP?
 
 O DAP é uma convenção feita para padronizar as API's do Dispo, tanto as chamadas quanto para as implementações.
 
-<a href="https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1">Padrão de URL usado</a>
-
 <a href="https://axios-http.com/ptbr/docs/intro">Documentação AXIOS para o react</a>
 
-## Annotations usados
+**Wiki do DAP para fazer uma API**
 
-### Métodos HTTP
+<a href="https://github.com/Dispo-Empresa/Dispo-Service/wiki/DAP-%E2%80%90-Dispo-Api-Patter">DAP no .NET</a>
 
-`[HttpGet]` <br>
-`[HttpPost]` <br>
-`[HttpPut]` <br>
-`[HttpDelete]`
+# Chamando uma API
 
-### Rota
+**Imports:**
 
-`[Route("")]`
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/744318fa-8d35-4bd8-bf97-2e03ccad764f" width="500px" />
 
-### Necessita token para fazer a requisição
+Fazendo a chamadada de um GET e usando os retornos do API_RESPONSE
 
-`[Authorize]`
-
-### Não necessita token para fazer a requisição
-
-`[AllowAnonymous]`
-
-### Necessita ser a role especificada para fazer a requisição
-
-`[Authorize(Roles = "")]`
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/dae62055-2bcf-4cfb-b55c-9a0be7b15db2" width="800px" />
 
 ## Adicionando um novo endpoint
 
@@ -44,12 +31,6 @@ Exemplo:
 * **"teste/getAll"**: Rota configurada
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c3dfdf98-48b6-4a7f-af5b-9e7467c6bf67" width="400px" />
-
-A rota do controller deve ter o final com o nome do controller em minúsculo
-
-**Exemplo:** O nome do controller é **TesteController**, a rota fica **[Route("/api/v1/teste")]**
-
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8924dad9-8372-4705-8e88-232f0da63060" width="400px" />
 
 ## Chamadas de métodos HTTP
 
@@ -75,7 +56,7 @@ Quando for passar algum id como parametro para um get, put ou remove, pode ser p
   { key: "campo2", value: valorCampo2 },
 ]`
 
-**Exemplos usados na imagem:**
+### Exemplos usados na imagem:
 
 * **responseGetAll**: Get sem parâmetros deve ser chamado apenas com o endpoint
 * **responseGetId**: Get com apenas um parâmetro sendo ele o Id
@@ -86,29 +67,17 @@ Quando for passar algum id como parametro para um get, put ou remove, pode ser p
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cde56174-bc98-46a5-8c41-58ecff5c3f14" width="400px" />
 
+## Métodos HTTP
+
 ### POST
 
 **Objeto a ser passado como parâmetro para o body**
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/2ee389cf-8e97-4b30-94fd-732e294d3b14" width="300px" />
-
-**Exemplo de método POST no c#, o parâmetro deve ter o [FromBody] para a api identificar que ele vai vir do body e não de outro lugar, como na rota ou algo do tipo**
-
-**Chamada:**
-
-**Parâmetros: (endpoint, data)**
-
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/e495ba52-63d4-4f1b-ae0c-bcd6111de463" width="500px" />
-
-**Chamada:**
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/2ee389cf-8e97-4b30-94fd-732e294d3b14" width="300px" /> <br>
 
 **Parâmetros: (endpoint, data)**
 <br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cb8b4b3c-0022-4dfa-b5d1-dbeb8140d26d" width="300px" />
-
-**Dto de exemplo:**
-
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/1b6ad31f-fc9d-462b-bbcd-5c5d6a10efe5" width="300px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/cb8b4b3c-0022-4dfa-b5d1-dbeb8140d26d" width="400px" />
 
 ### GET
 
@@ -120,23 +89,17 @@ Quando for passar algum id como parametro para um get, put ou remove, pode ser p
 
 3. Com dois ou mais parâmetros
 
-**Chamada:**
-
 **Parâmetros: (endpoint, parameters)**
 <br>
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/7b841391-5268-4167-80a3-6481930d14ec" width="300px" />
 
 ### PUT
 
-**Chamada:**
-
 **Parâmetros: (endpoint, id, data)**
 <br>
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/bcf22dda-5f80-4179-80c8-e71370b8ed22" width="500px" />
 
 ### DELETE
-
-**Chamada:**
 
 **Parâmetros: (endpoint, id)**
 <br>
@@ -155,6 +118,11 @@ Quando for passar algum id como parametro para um get, put ou remove, pode ser p
 
 Esse é o seguinte objeto de resposta para as **API's**, ele segue o padrão de resposta do c# com o **ResponseModelBuilder**
 
+O padrão para respostas das API's seguem o padrão do axios.
+
+<a href="https://axios-http.com/ptbr/docs/res_schema">Documentação AXIOS sobre esquema de respostas</a> <br>
+<a href="https://axios-http.com/ptbr/docs/handling_errors">Documentação AXIOS sobre manipulação dos erros</a>
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/0701f6f0-326c-4401-8c12-e466412b2fa7" width="800px" />
 
 **Em caso de sucesso na requisição:**
@@ -165,10 +133,6 @@ Esse é o seguinte objeto de resposta para as **API's**, ele segue o padrão de 
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/b4044798-d764-420d-9073-7c57b20f9d5a" width="400px" />
 
-**ResponseModelBuilder:**
+**Usando os retornos:**
 
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="400px" />
-
-**Exemplo de resposta:**
-
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/04ac18c7-aac9-4b2d-acfd-ef934df4d955" width="700px" />
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/dae62055-2bcf-4cfb-b55c-9a0be7b15db2" width="800px" />
