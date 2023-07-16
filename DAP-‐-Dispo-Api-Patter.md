@@ -85,6 +85,17 @@ A rota do controller deve ter o final com o nome do controller em minúsculo
 
 ## Configurações e chamada de API
 
+Para as chamadas de API temos os métodos get, post, put e remove que estão localizados no seguinte caminho:
+
+`src/services/methods.js`
+
+_**Obs:** Tem que ser remove pois a palavra "delete" é uma palavra restrita do react e não pode ser usada como nome de varíavel/constante ou qualquer coisa do tipo._
+
+* A base da URL por enquanto é o localhost
+* O timeout configurado é de 10 segundos
+* Content-Type é configurado como json, ou seja, a informação enviada/recebida é tratada como json
+* Authorization é configurado pelo token obtido no login do usuário
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/ed7aebf6-e86f-4375-8095-3dcbc1202069" width="400px" />
 
 ## Retornos de API
