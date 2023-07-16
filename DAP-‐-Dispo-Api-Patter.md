@@ -2,9 +2,9 @@
 
 O DAP é uma convenção feita para padronizar chamadas de API no Dispo
 
-https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1
+<a href="https://developers.google.com/search/docs/crawling-indexing/url-structure?hl=en&visit_id=638247219391604556-2913092254&rd=1">Padrão de URL usado</a>
 
-https://axios-http.com/ptbr/docs/intro
+<a href="https://axios-http.com/ptbr/docs/intro">Documentação AXIOS para o react</a>
 
 ## Adicionando um novo endpoint
 
