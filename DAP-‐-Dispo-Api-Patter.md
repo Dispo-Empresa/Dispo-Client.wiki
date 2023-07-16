@@ -6,12 +6,49 @@ O DAP é uma convenção feita para padronizar as API's do Dispo, tanto as chama
 
 <a href="https://axios-http.com/ptbr/docs/intro">Documentação AXIOS para o react</a>
 
+## Annotations usados
+
+### Métodos HTTP
+
+`[HttpGet]` <br>
+`[HttpPost]` <br>
+`[HttpPut]` <br>
+`[HttpDelete]`
+
+### Rota
+
+`[Route("")]`
+
+### Necessita token para fazer a requisição
+
+`[Authorize]`
+
+### Não necessita token para fazer a requisição
+
+`[AllowAnonymous]`
+
+### Necessita ser a role especificada para fazer a requisição
+
+`[Authorize(Roles = "")]`
+
 ## Adicionando um novo endpoint
 
 `src/data/constants/endpoints.js`
 
+O padrão para os endpoints seguem o padrão de controllers no c#
+
+Exemplo:
+
+* **teste**: Nome do Controller
+* **getAll**: Nome da Action/Método
+* **"teste/getAll"**: Rota configurada
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/c3dfdf98-48b6-4a7f-af5b-9e7467c6bf67" width="400px" />
-<br>
+
+A rota do controller deve ter o final com o nome do controller em minúsculo
+
+**Exemplo:** O nome do controller é **TesteController**, a rota fica **[Route("/api/v1/teste")]**
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8924dad9-8372-4705-8e88-232f0da63060" width="400px" />
 
 ## Chamadas de métodos HTTP
