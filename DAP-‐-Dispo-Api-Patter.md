@@ -125,12 +125,22 @@ Quando for passar algum id como parametro para um get, put ou remove, pode ser p
 
 ## Retornos de API
 
+Esse é o seguinte objeto de resposta para as **API's**, ele segue o padrão de resposta do c# com o **ResponseModelBuilder**
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/0701f6f0-326c-4401-8c12-e466412b2fa7" width="800px" />
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/484dd08b-101b-4a18-b34f-ec3e695e19f7" width="400px" />
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/b4044798-d764-420d-9073-7c57b20f9d5a" width="500px" />
-<br>
+
+**Em caso de sucesso na requisição:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/484dd08b-101b-4a18-b34f-ec3e695e19f7" width="300px" />
+
+**Em caso de erro na requisição:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/b4044798-d764-420d-9073-7c57b20f9d5a" width="400px" />
+
+**ResponseModelBuilder:**
+
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/96d984b3-a104-4732-8cc2-74124c78fa57" width="400px" />
-<br>
-<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/04ac18c7-aac9-4b2d-acfd-ef934df4d955" width="800px" />
+
+**Exemplo de resposta:**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/04ac18c7-aac9-4b2d-acfd-ef934df4d955" width="700px" />
