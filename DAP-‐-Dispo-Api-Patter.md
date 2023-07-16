@@ -1,4 +1,4 @@
-# Como aplicar o Dispo Api Pattern no react?
+# Como aplicar o DAP
 
 O DAP é uma convenção feita para padronizar as API's do Dispo, tanto as chamadas quanto para as implementações.
 
