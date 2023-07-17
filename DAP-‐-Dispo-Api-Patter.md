@@ -30,11 +30,11 @@ Podemos usar o useFetch no começo do componente para obter várias coisas, como
 
 O useFetch retorna os seguintes estados:
 
-****data:** Conteúdo retornado na resposta da API através do objeto API_RESPONSE**
+**data:** Conteúdo retornado na resposta da API através do objeto API_RESPONSE
 
-****loading:** Booleano que indica true quando a API ainda está em processamento**
+**loading:** Booleano que indica true quando a API ainda está em processamento
 
-****error:** Objeto de erro em caso de falha na requisição**
+**error:** Objeto de erro em caso de falha na requisição
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/eacc90b8-d6c7-40db-b13d-70004ff3472c" width="500px" />
 
