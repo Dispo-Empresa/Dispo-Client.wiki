@@ -18,6 +18,34 @@ Fazendo a chamadada de um GET e usando os retornos do API_RESPONSE
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/dae62055-2bcf-4cfb-b55c-9a0be7b15db2" width="800px" />
 
+## Requisição GET através de Hook useFetch
+
+Podemos usar o useFetch no começo do componente para obter várias coisas, como por exemplo opções para um input de Select, registros para uma datatable e várias outras coisas.
+
+**Imports**
+
+![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/5c627a1a-f461-4fc2-8922-c09b7ca8370e)
+
+**Fazendo uma chamada através do useFetch**
+
+O useFetch retorna os seguintes estados:
+
+****data:** Conteúdo retornado na resposta da API através do objeto API_RESPONSE**
+
+****loading:** Booleano que indica true quando a API ainda está em processamento**
+
+****error:** Objeto de erro em caso de falha na requisição**
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/eacc90b8-d6c7-40db-b13d-70004ff3472c" width="500px" />
+
+Os parâmetros do useFetch são os mesmos do método get convencional.
+
+Parâmetro 1: Endpoint
+
+Parâmetro 2: Parâmetros do endpoint, caso tenha apenas 1 passa direto, caso tenha mais faça da seguinte forma:
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/032567bb-22c6-47e7-851c-068e084eb553" width="400px" />
+
 ## Adicionando um novo endpoint
 
 Em um contexto de desenvolvimento de API, um endpoint é um URL específico em que as solicitações podem ser feitas para interagir com o serviço ou aplicativo subjacente. Os endpoints são usados para executar operações específicas, como recuperar dados, enviar dados, atualizar informações ou excluir recursos.
