@@ -2,7 +2,7 @@
 
 ![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/66e252dc-9645-4801-a300-233dc5b7b97a)
 
-## Parâmetros:
+## Parâmetros
 
 * **rowClick** - Habilita o click nas linhas, elas ativam a checkbox caso tenha
 * **noDataMessage** - Mensagem que aparece DataTable caso não tenha resultados
@@ -17,7 +17,7 @@
 
 ![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/b2436c7b-0a70-49a0-acf8-f25c0b9ae8b8)
 
-## Exemplo:
+## Exemplo
 
 ```javascript
 import React, { useState } from "react";
