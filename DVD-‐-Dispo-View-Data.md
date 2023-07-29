@@ -80,3 +80,7 @@ function Teste() {
   );
 }
 ```
+
+https://primereact.org/datatable/
+https://primereact.org/theming/
+https://designer.primereact.org/#/
