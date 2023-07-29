@@ -1,6 +1,6 @@
 # Datatable simples
 
-![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/66e252dc-9645-4801-a300-233dc5b7b97a)
+![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/8e8e4533-6c94-4df0-be00-0c199406c573)
 
 ## Parâmetros
 
@@ -12,24 +12,26 @@
 * **data** - Registros que compõem a Datatable
 * **loading** - Habilita o loading assincrono da Datatable
 * **customButtons** - Botões customizáveis que vão ficar na coluna Ações
+* **selectedItens** - Itens selecionados que podem ser obtidos ao selecionar os itens nas checkbox
+* **setSelectedItens** - Set dos itens selecionados
 * **onDeleteButton** - Ação que vai ser executada ao clicar no botão Delete, caso não tenha, o botão não aparecerá
 * **onViewButton** - Ação que vai ser executada ao clicar no botão View, caso não tenha, o botão não aparecerá
 
-![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/b2436c7b-0a70-49a0-acf8-f25c0b9ae8b8)
+![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/5e28b963-ee72-43a9-95bf-29fe0a90e13e)
 
 ## Exemplo
 
 ```javascript
 import React, { useState } from "react";
 
-import ContentPage from "../layouts/content/ContentPage";
-import Datatable from "../components/structured/datatable/Datatable";
-import useFetch from "../hooks/useFetchApi";
-import ButtonGroup from "../components/ui/buttons/group/ButtonGroup";
-import { ENDPOINTS } from "../utils/constants/endpoints";
-import { QueryDataButton } from "../components/ui/buttons/icons/IconButton";
+import useFetch from "../../../hooks/useFetchApi";
+import Datatable from "../../../components/structured/datatable/Datatable";
+import ContentPage from "../../../layouts/content/ContentPage";
+import ButtonGroup from "../../../components/ui/buttons/group/ButtonGroup";
+import { ENDPOINTS } from "../../../utils/constants/endpoints";
+import { QueryDataButton } from "../../../components/ui/buttons/icons/IconButton";
 
-function Teste() {
+function ProductQueryCard() {
   const [selectedProducts, setSelectedProducts] = useState(null);
   const { data, loading } = useFetch(ENDPOINTS.products.getAll);
 
@@ -41,7 +43,7 @@ function Teste() {
     { field: "unitOfMeasurement", header: "Unidade de Peso" },
   ];
 
-  const customButtons = (row) => {
+  const customButtons = (row) => { // <--- Padrão para botões personalizados
     return (
       <ButtonGroup>
         <QueryDataButton
@@ -52,7 +54,7 @@ function Teste() {
       </ButtonGroup>
     );
   };
-  
+
   const deleteTest = (row) => {
     alert("Deletando: " + row.id);
   };
@@ -62,7 +64,7 @@ function Teste() {
   };
 
   return (
-    <ContentPage title="Datatable teste">
+    <ContentPage title="Produtos">
       <Datatable
         noDataMessage="Produtos não encontrados"
         showCheckbox
@@ -71,14 +73,17 @@ function Teste() {
         data={data}
         loading={loading}
         //customButtons={customButtons}
-        setSelectedProducts={setSelectedProducts}
-        selectedProducts={selectedProducts}
+        setSelectedItens={setSelectedProducts}
+        selectedItens={selectedProducts}
         onDeleteButton={deleteTest}
         onViewButton={viewTest}
       />
     </ContentPage>
   );
 }
+
+export default ProductQueryCard;
+
 ```
 
 https://primereact.org/datatable/ <br>
