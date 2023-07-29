@@ -81,6 +81,6 @@ function Teste() {
 }
 ```
 
-https://primereact.org/datatable/
-https://primereact.org/theming/
+https://primereact.org/datatable/ <br>
+https://primereact.org/theming/ <br>
 https://designer.primereact.org/#/
