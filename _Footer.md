@@ -1,0 +1,1 @@
+Como usar modo edição no REACT
