@@ -1,5 +1,7 @@
 # Como configurar o modo edição
 
+**Documento para download:** [Documentação modo edição.odt](https://github.com/Dispo-Empresa/Dispo-Client/files/13492534/Documentacao.modo.edicao.odt)
+
 1 - Todas as telas de cadsastro precisam seguir um padrão: Card, QueryCard e RegisterCard. Exemplo abaixo.
 
 ![image](https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/518b1e52-5c2f-497e-b37e-b8bb2e5f5635)
