@@ -1,1 +1,0 @@
-[Documentação modo edição.odt](https://github.com/Dispo-Empresa/Dispo-Client/files/13492534/Documentacao.modo.edicao.odt)
