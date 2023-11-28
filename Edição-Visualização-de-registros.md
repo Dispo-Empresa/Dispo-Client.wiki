@@ -1,4 +1,4 @@
-# COMO CONFIGURAR O MODO EDIÇÃO 
+# Como configurar o modo edição
 
 1 - Todas as telas de cadsastro precisam seguir um padrão: Card, QueryCard e RegisterCard. Exemplo abaixo.
 
