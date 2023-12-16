@@ -50,6 +50,10 @@ _**Obs:** O terceiro e quarto quadrante não nos importa muito, talvez você ir�
 
 <img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/ea709f80-6ff9-46e2-acdf-8608c8e64b98" width="400" /><br><br>
 
+Caso a **Flag Track** esteja marcada, **não ira criar um pull request quando der o push** pois vai subir direto na branch na qual foi baseada.
+
+<img src="https://github.com/Dispo-Empresa/Dispo-Client/assets/70355394/02b14714-1ea2-4330-b8b2-661a238008e2" width="400" />
+
 * **Após isso a branch será criada localmente com sucesso e você já pode dar o checkout nela ou se caso a opção Switch to new branch já estivesse marcada como é o caso da print você já pode começar a codar**
 
 ## Checkout
